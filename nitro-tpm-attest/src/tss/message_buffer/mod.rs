@@ -258,6 +258,8 @@ fn define_nv_index(
             tss_esapi::attributes::nv_index::NvIndexAttributes::builder()
                 .with_auth_read(true)
                 .with_auth_write(true)
+                // The random authorization value needs no dictionary attack protection
+                .with_no_da(true)
                 .build()?,
         )
         .with_data_area_size(size)
