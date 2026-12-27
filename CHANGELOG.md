@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### nitro-tpm-attest
+
+#### Fixed
+- Attestation works during a dictionary attack lockout and no longer makes a boot that ends without an orderly shutdown count as a failed authorization: the NV index of a request is defined with `TPMA_NV_NO_DA`, as its authorization value is random
+
 ### nitro-tpm-pcr-compute
 
 #### Added
